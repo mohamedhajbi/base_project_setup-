@@ -1,0 +1,22 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: opacity 0.2s, transform 0.1s;
+}
+
+.btn:hover:not(:disabled) { opacity: 0.88; }
+.btn:active:not(:disabled) { transform: scale(0.97); }
+.btn:disabled { opacity: 0.45; cursor: not-allowed; }
+
+.primary { background: #e94560; color: #fff; }
+.danger  { background: #c0392b; color: #fff; }
+.ghost   { background: transparent; color: #1a1a2e; border: 2px solid #1a1a2e; }
+
+.sm { padding: 0.3rem 0.75rem;  font-size: 0.8rem; }
+.md { padding: 0.55rem 1.2rem;  font-size: 0.95rem; }
+.lg { padding: 0.75rem 1.75rem; font-size: 1.05rem; }
